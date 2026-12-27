@@ -1,4 +1,4 @@
-# sweet-home-online
+# Sweet Home Online
 
 ## Vision
 

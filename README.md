@@ -1,2 +1,2 @@
-# sweet-home-online
+# Sweet Home Online
 An app designed for roommates to easily track shared expenses, split costs fairly, and request payments without complicated calculations or awkward conversations.
